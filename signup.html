@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sign Up</title>
+<style>
+body{background:#c9c9c9;font-family:Arial;text-align:center;}
+.input-box{padding:12px;width:250px;margin:8px;border-radius:8px;border:1px solid #888;}
+.btn{padding:10px 40px;margin:10px;border-radius:6px;}
+.role-box{background:#9ac3e5;width:250px;padding:12px;margin:6px;border-radius:8px;}
+</style>
+</head>
+
+<body>
+
+<h2>Event Management System</h2>
+
+<form action="php/signup.php" method="POST">
+
+<input class="input-box" type="text" name="name" placeholder="Name" required><br>
+<input class="input-box" type="email" name="email" placeholder="Email" required><br>
+<input class="input-box" type="password" name="password" placeholder="Password" required><br>
+
+<div class="role-box">Vendor <input type="radio" name="role" value="vendor"></div>
+<div class="role-box">User <input type="radio" name="role" value="user" checked></div>
+
+<select class="input-box" name="category">
+<option value="Catering">Catering</option>
+<option value="Florist">Florist</option>
+<option value="Decoration">Decoration</option>
+<option value="Lighting">Lighting</option>
+</select><br>
+
+<button class="btn" type="submit">Sign Up</button>
+<a href="index.html"><button class="btn" type="button">Back</button></a>
+
+</form>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User Dashboard</title>
+
+<style>
+    body {
+        background:#2F343A;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 40px;
+    }
+    h2 {
+        background:#1E5CCF;
+        color:white;
+        padding:12px;
+        border-radius:10px;
+        width:420px;
+        margin:auto;
+        font-size:26px;
+    }
+    .btn{
+        padding:12px 35px;
+        margin:12px;
+        background:#737373;
+        border:none;
+        border-radius:8px;
+        color:white;
+        font-size:15px;
+        cursor:pointer;
+        transition:0.2s;
+    }
+    .btn:hover{
+        background:#565656;
+    }
+    .logout {
+        margin-top: 30px;
+        background:#C62828;
+    }
+</style>
+
+</head>
+<body>
+
+<h2>WELCOME USER</h2>
+
+<!-- Buttons -->
+<button class="btn" onclick="location.href='php/view_vendors.php'">Vendor</button>
+<button class="btn" onclick="location.href='php/view_cart.php'">Cart</button>
+<button class="btn" onclick="location.href='php/guest_list.html'">Guest List</button>
+<button class="btn" onclick="location.href='php/order_status.html'">Order Status</button>
+
+<br><br>
+
+<!-- ✅ Logout Button Added Properly -->
+<button class="btn logout" onclick="location.href='php/logout.php'">Logout</button>
+
+</body>
+</html>
